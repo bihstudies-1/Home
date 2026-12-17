@@ -1298,3 +1298,14 @@ margin-right: calc(50% - 50vw);
     width: 100%;
     z-index: 1000;
 }
+/* Homepage header correction */
+
+.home-page #bihs-header-container {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.home-page #bihs-header-container .header {
+    position: relative;
+}
