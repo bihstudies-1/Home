@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
   try {
 
-    const response = await fetch("footer.html");
+    const response = await  fetch("footer-new.html");
 
     if (!response.ok) {
       throw new Error("Unable to load BIHS footer");
