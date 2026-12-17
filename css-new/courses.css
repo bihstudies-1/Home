@@ -233,3 +233,151 @@
   background: #faf7ef;
   border-radius: 8px;
 }
+/* ==========================================
+   BIHS COURSE INTEREST SURVEY
+   ========================================== */
+
+.cr-main .cr-survey {
+  max-width: 850px;
+  width: 100%;
+  margin: 2.5rem auto;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  background: #faf7ef;
+  color: #173955;
+  text-align: left;
+  border: 1px solid #ccb98e;
+  border-radius: 30px 3px 30px 3px;
+  box-shadow: 0 15px 45px #00000018;
+}
+
+/* Questions */
+
+.cr-survey fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 2rem;
+  min-width: 0;
+}
+
+.cr-survey legend,
+.cr-survey-field > label {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: normal;
+  line-height: 1.5;
+  color: #173955;
+  margin-bottom: 1rem;
+}
+
+/* Course choices */
+
+.cr-survey .cr-survey-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #ded6c5;
+  cursor: pointer;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+
+.cr-survey-option:hover {
+  color: #997638;
+}
+
+.cr-survey input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 3px 0 0;
+  flex-shrink: 0;
+  accent-color: #173955;
+  cursor: pointer;
+}
+
+/* Text fields */
+
+.cr-survey input[type="text"],
+.cr-survey input[type="email"],
+.cr-survey textarea {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d4c5a3;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #173955;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.cr-survey-courses input[type="text"] {
+  margin-top: 0.85rem;
+}
+
+.cr-survey textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+.cr-survey input:focus,
+.cr-survey textarea:focus {
+  outline: 2px solid #bda16a;
+  outline-offset: 2px;
+}
+
+.cr-survey-field {
+  margin-bottom: 1.5rem;
+}
+
+/* Name and email side by side */
+
+.cr-survey-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* Submission */
+
+.cr-main .cr-survey .cr-survey-note {
+  font-size: 0.85rem;
+  color: #526779;
+  margin: 0 0 1.5rem;
+}
+
+.cr-survey .cr-survey-submit {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  background: #173955;
+  color: #ffffff;
+  border: 1px solid #bda16a;
+  padding: 1rem 2rem;
+  border-radius: 3px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cr-survey .cr-survey-submit:hover {
+  background: #28536c;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .cr-survey-contact {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .cr-survey .cr-survey-submit {
+    width: 100%;
+  }
+}
+
+/* END BIHS COURSE INTEREST SURVEY */
